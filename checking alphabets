@@ -1,0 +1,15 @@
+def is_alphabet (char):
+    """Check if the given charactar is an alphabet (A-Z or a-z)."""
+    return char.isalpha()
+def main():
+    user_input = input("Enter a character: ").strip()
+    if len(user_input) != 1:
+        print(" Error: Please enter exactly ONE character.")
+        return
+
+    if is_alphabet(user_input):
+        print(f"'{user_input}' is an alphabet.")
+    else:
+        print(f"'{user_input}' is NOT an alphabet.")
+if __name__ == "__main__":
+    main()
